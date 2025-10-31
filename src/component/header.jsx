@@ -1,9 +1,11 @@
+import { Link } from "react-router-dom";
+
 export default function Header(){
     return(
         <>
             <header class="navbar">
                 <div class="logo">
-                <span>FPT Aptech</span>
+                <Link style={{textDecoration: 'none', color: 'black'}} to={"/"}>FPT Aptech</Link>
                 </div>
                 <nav class="nav-links">
                 <a href="#">About Us</a>
