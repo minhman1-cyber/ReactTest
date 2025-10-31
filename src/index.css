@@ -1,3 +1,169 @@
-:root {
-  
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Header */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+}
+
+.nav-links a {
+  margin: 0 12px;
+  color: #555;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #f97316;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signin {
+  background-color: #f97316;
+  color: #fff;
+  border: none;
+}
+
+.signin:hover {
+  background-color: #ea580c;
+}
+
+.signup {
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+  background: #fff;
+}
+
+.signup:hover {
+  background-color: #eff6ff;
+}
+
+/* Banner */
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Who should learn */
+.learn-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.learn-section h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #2563eb;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Course Section */
+.course-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.course-section h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 25px;
+}
+
+.icons img {
+  height: 60px;
+  width: auto;
+}
+
+.course-section p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+  background-color: #fafafa;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #666;
+  border-top: 1px solid #e5e5e5;
 }
